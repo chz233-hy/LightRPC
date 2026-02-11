@@ -1,0 +1,4 @@
+lightrpc/provider/target
+lightrpc/open-api/target
+lightrpc/lightrpc-core/target
+lightrpc/consumer/target
