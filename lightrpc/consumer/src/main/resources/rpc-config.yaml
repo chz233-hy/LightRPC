@@ -1,0 +1,4 @@
+services:
+  pay-service:
+    - host: "localhost"
+      port: "8080"
